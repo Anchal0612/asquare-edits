@@ -5,7 +5,7 @@ import { Mail, Phone, MapPin, MessageCircle, Send, Clock } from 'lucide-react';
 const contactInfo = [
   { icon: Mail, title: 'Email Us', content: 'asquareedits18@gmail.com', link: 'mailto:asquareedits18@gmail.com', color: 'icon-cyan', border: 'border-cyan-500/30 hover:border-cyan-400/60' },
   { icon: Phone, title: 'Call Us', content: '+91 94777 60238', link: 'tel:+919477760238', color: 'icon-emerald', border: 'border-emerald-500/30 hover:border-emerald-400/60' },
-  { icon: MapPin, title: 'Visit Us', content: 'Jhaubqgan Nalir Math, Barrackpore, Kolkata-700120, West Bengal', link: 'https://www.google.com/maps?q=Jhaubqgan%20Nalir%20Math%2C%20Barrackpore%2C%20Kolkata-700120%2C%20West%20Bengal&output=embed', color: 'icon-gold', border: 'border-amber-500/30 hover:border-amber-400/60' },
+  { icon: MapPin, title: 'Visit Us', content: 'Paschim Surjyapur, Debpukur Barrackpore, Kolkata-700120, West Bengal', link: 'https://maps.app.goo.gl/Wq9AU97AxP2H3mxx5?g_st=ac', color: 'icon-gold', border: 'border-amber-500/30 hover:border-amber-400/60' },
   { icon: Clock, title: 'Working Hours', content: 'Mon - Sat: 10AM - 7PM', link: '#', color: 'icon-rose', border: 'border-rose-500/30 hover:border-rose-400/60' },
 ];
 

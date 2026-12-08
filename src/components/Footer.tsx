@@ -99,7 +99,7 @@ export default function Footer() {
                 <Phone className="w-4 h-4 text-emerald-400" /> +91 94777 60238
               </a>
               <div className="flex items-start gap-2.5 text-silver-400 text-sm">
-                <MapPin className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" /> Jhaubqgan Nalir Math, Barrackpore, Kolkata-700120, West Bengal
+                <MapPin className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" /> Paschim Surjyapur, Debpukur, Barrackpore, Kolkata-700120, West Bengal
               </div>
             </div>
           </div>
